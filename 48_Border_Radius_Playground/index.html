@@ -1,0 +1,38 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Round the corners</title>
+        <link href="style.css" rel="stylesheet" />
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <main>
+            <header class="project-heading"><h1>Round The Corners</h1></header>
+            <div class="split">
+                <div class="preview-panel">
+                    <div class="preview"><div id="box"></div></div>
+                    <output class="result" id="code"></output>
+                </div>
+                <div class="controls-panel">
+                    <label for="radius">
+                        Corner radius:
+                        <span id="radius-value">20</span>
+                        %
+                    </label>
+                    <input id="radius" max="50" min="0" type="range" value="20" />
+                    <label for="size">
+                        Size:
+                        <span id="size-value">140</span>
+                        px
+                    </label>
+                    <input id="size" max="180" min="60" type="range" value="140" />
+                    <label for="color">Box color</label>
+                    <input id="color" type="color" value="#b66b4d" />
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
