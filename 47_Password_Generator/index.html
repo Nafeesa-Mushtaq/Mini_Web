@@ -1,0 +1,53 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Password generator</title>
+        <link href="style.css" rel="stylesheet" />
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <main>
+            <header class="project-heading"><h1>Password Generator</h1></header>
+            <div class="split">
+                <div class="controls-panel">
+                    <label for="password">Generated Password</label>
+                    <input autocomplete="off" id="password" readonly="" spellcheck="false" />
+                    <label for="length">
+                        Length:
+                        <span id="length-value">16</span>
+                    </label>
+                    <input id="length" max="32" min="8" type="range" value="16" />
+                    <div class="row">
+                        <button id="generate">Generate</button>
+                        <button class="secondary" id="copy">Copy</button>
+                    </div>
+                    <p class="status" id="status" role="status"></p>
+                </div>
+                <div class="options-panel">
+                    <fieldset>
+                        <legend>Include characters</legend>
+                        <label>
+                            <input checked="" disabled="" type="checkbox" />
+                            Lowercase letters
+                        </label>
+                        <label>
+                            <input checked="" id="uppercase" type="checkbox" />
+                            Uppercase letters
+                        </label>
+                        <label>
+                            <input checked="" id="numbers" type="checkbox" />
+                            Numbers
+                        </label>
+                        <label>
+                            <input id="symbols" type="checkbox" />
+                            Symbols
+                        </label>
+                    </fieldset>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
