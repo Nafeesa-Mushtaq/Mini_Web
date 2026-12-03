@@ -1,0 +1,32 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Ready for a day out</title>
+        <link href="style.css" rel="stylesheet" />
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <main>
+            <header class="project-heading"><h1>Ready For A Day Out</h1></header>
+
+            <ol aria-label="Guide progress" id="steps">
+                <li aria-current="step">1</li>
+                <li>2</li>
+                <li>3</li>
+                <li>4</li>
+            </ol>
+            <section aria-live="polite">
+                <p class="muted" id="count">STEP 1 OF 4</p>
+                <h2 id="title">Choose a place</h2>
+                <p id="text">Pick somewhere you can comfortably reach and enjoy in a day.</p>
+            </section>
+            <div class="row">
+                <button class="secondary" disabled="" id="previous">Back</button>
+                <button id="next">Next step</button>
+            </div>
+        </main>
+    </body>
+</html>
