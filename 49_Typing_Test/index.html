@@ -1,0 +1,56 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Typing practice</title>
+        <link href="style.css" rel="stylesheet" />
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <main>
+            <header class="project-heading">
+                <h1>Typing practice</h1>
+                <p class="muted">
+                    Type the passage exactly. The timer begins with your first character.
+                </p>
+            </header>
+            <div class="split">
+                <div class="passage-panel">
+                    <p id="passage">
+                        Small steps can lead to great things. Keep learning and enjoy the journey.
+                    </p>
+                </div>
+                <div class="controls-panel">
+                    <label for="typing">Your typing</label>
+                    <textarea
+                        autocapitalize="off"
+                        autocomplete="off"
+                        id="typing"
+                        placeholder="Start here…"
+                        rows="4"
+                        spellcheck="false"
+                    ></textarea>
+                </div>
+            </div>
+
+            <div class="stats">
+                <p>
+                    <strong id="time">0s</strong>
+                    Time
+                </p>
+                <p>
+                    <strong id="speed">0</strong>
+                    WPM
+                </p>
+                <p>
+                    <strong id="accuracy">100%</strong>
+                    Accuracy
+                </p>
+            </div>
+            <button id="restart">Start again</button>
+            <p class="status" id="status" role="status">Ready when you are.</p>
+        </main>
+    </body>
+</html>
