@@ -1,0 +1,63 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Sign-up form practice</title>
+        <link href="style.css" rel="stylesheet" />
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <main>
+            <header class="project-heading">
+                <h1>Sign-Up Form</h1>
+                <p class="muted">
+                    A practice form. No account is created and nothing is sent or saved.
+                </p>
+            </header>
+
+            <form id="form">
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input autocomplete="name" id="name" maxlength="60" minlength="2" required="" />
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input
+                        autocomplete="email"
+                        id="email"
+                        maxlength="120"
+                        required=""
+                        type="email"
+                    />
+                </div>
+                <div class="field">
+                    <label for="password">Password</label>
+                    <input
+                        aria-describedby="password-help"
+                        autocomplete="new-password"
+                        id="password"
+                        maxlength="100"
+                        minlength="8"
+                        required=""
+                        type="password"
+                    />
+                    <p class="muted" id="password-help">Use at least 8 characters.</p>
+                </div>
+                <div class="field">
+                    <label for="confirm">Confirm password</label>
+                    <input autocomplete="new-password" id="confirm" required="" type="password" />
+                </div>
+                <div class="form-footer">
+                    <label class="check">
+                        <input id="show" type="checkbox" />
+                        Show passwords
+                    </label>
+                    <div class="row"><button>Check details</button></div>
+                </div>
+            </form>
+            <p class="status" id="status" role="status"></p>
+        </main>
+    </body>
+</html>
