@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Mini Web Projects</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <main>
+            <header>
+                <p class="eyebrow">HTML · CSS · JAVASCRIPT</p>
+                <h1>
+                    Small Projects.
+                    <br />
+                    A Little Practice Every Day.
+                </h1>
+                <p class="intro">
+                    50 mini web projects, built around the basics.
+                </p>
+                <span class="total">01 - 50</span>
+            </header>
+            <section class="toolbar" aria-label="Find a project">
+                <div>
+                    <label for="search">Find a project</label>
+                    <input
+                        id="search"
+                        type="search"
+                        placeholder="Try calculator, game, or color…"
+                    />
+                </div>
+                <div>
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option value="all">All projects</option>
+                        <option>Time</option>
+                        <option>Numbers</option>
+                        <option>Text</option>
+                        <option>Colors</option>
+                        <option>Games</option>
+                        <option>Everyday</option>
+                        <option>Interface</option>
+                        <option>Layouts</option>
+                    </select>
+                </div>
+            </section>
+            <p id="count" role="status">50 projects</p>
+            <section class="projects" aria-label="Projects">
+                <a
+                    class="project"
+                    href="01_Calculator/index.html"
+                    data-category="Numbers"
+                    data-search="Pocket calculator Add, subtract, multiply, and divide. Numbers"
+                >
+                    <span class="project-number">01</span>
+                    <span class="category">Numbers</span>
+                    <h2>Pocket Calculator</h2>
+                    <p>Add, subtract, multiply, and divide.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="02_Digital_Clock/index.html"
+                    data-category="Time"
+                    data-search="Desk clock Local time with a 12 or 24 hour display. Time"
+                >
+                    <span class="project-number">02</span>
+                    <span class="category">Time</span>
+                    <h2>Desk Clock</h2>
+                    <p>Local time with a 12 or 24 hour display.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="03_Calendar/index.html"
+                    data-category="Time"
+                    data-search="Monthly calendar Browse months and jump back to today. Time"
+                >
+                    <span class="project-number">03</span>
+                    <span class="category">Time</span>
+                    <h2>Monthly Calendar</h2>
+                    <p>Browse months and jump back to today.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="04_Stopwatch/index.html"
+                    data-category="Time"
+                    data-search="Lap stopwatch Start, pause, reset, and record laps. Time"
+                >
+                    <span class="project-number">04</span>
+                    <span class="category">Time</span>
+                    <h2>Lap Stopwatch</h2>
+                    <p>Start, pause, reset, and record laps.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="05_Countdown_Timer/index.html"
+                    data-category="Time"
+                    data-search="Kitchen timer Set a countdown in minutes and seconds. Time"
+                >
+                    <span class="project-number">05</span>
+                    <span class="category">Time</span>
+                    <h2>Kitchen Timer</h2>
+                    <p>Set a countdown in minutes and seconds.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="06_Counter/index.html"
+                    data-category="Numbers"
+                    data-search="Click counter A simple positive and negative counter. Numbers"
+                >
+                    <span class="project-number">06</span>
+                    <span class="category">Numbers</span>
+                    <h2>Click Counter</h2>
+                    <p>A simple positive and negative counter.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="07_Todo_List/index.html"
+                    data-category="Everyday"
+                    data-search="Today’s list Add tasks, mark them done, and save them locally. Everyday"
+                >
+                    <span class="project-number">07</span>
+                    <span class="category">Everyday</span>
+                    <h2>Today's List</h2>
+                    <p>Add tasks, mark them done, and save them locally.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="08_Quick_Notes/index.html"
+                    data-category="Everyday"
+                    data-search="Quick note A small notepad that saves as you type. Everyday"
+                >
+                    <span class="project-number">08</span>
+                    <span class="category">Everyday</span>
+                    <h2>Quick Note</h2>
+                    <p>A small notepad that saves as you type.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="09_Word_Counter/index.html"
+                    data-category="Text"
+                    data-search="Word counter Count words, characters, and non-empty lines. Text"
+                >
+                    <span class="project-number">09</span>
+                    <span class="category">Text</span>
+                    <h2>Word Counter</h2>
+                    <p>Count words, characters, and non-empty lines.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="10_Text_Case_Converter/index.html"
+                    data-category="Text"
+                    data-search="Text case converter Switch between upper, lower, and title case. Text"
+                >
+                    <span class="project-number">10</span>
+                    <span class="category">Text</span>
+                    <h2>Text Case Converter</h2>
+                    <p>Switch between upper, lower, and title case.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="11_Character_Limit/index.html"
+                    data-category="Text"
+                    data-search="Short message Write a message with a 160 character limit. Text"
+                >
+                    <span class="project-number">11</span>
+                    <span class="category">Text</span>
+                    <h2>Short Message</h2>
+                    <p>Write a message with a 160 character limit.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="12_Quote_Cards/index.html"
+                    data-category="Everyday"
+                    data-search="A little encouragement Flip through a collection of short sayings. Everyday"
+                >
+                    <span class="project-number">12</span>
+                    <span class="category">Everyday</span>
+                    <h2>A Little Encouragement</h2>
+                    <p>Flip through a collection of short sayings.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="13_Color_Flipper/index.html"
+                    data-category="Colors"
+                    data-search="Color flipper Give the page a random background color. Colors"
+                >
+                    <span class="project-number">13</span>
+                    <span class="category">Colors</span>
+                    <h2>Color Flipper</h2>
+                    <p>Give the page a random background color.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="14_Color_Picker/index.html"
+                    data-category="Colors"
+                    data-search="Color notebook See a color in HEX and RGB. Colors"
+                >
+                    <span class="project-number">14</span>
+                    <span class="category">Colors</span>
+                    <h2>Color Notebook</h2>
+                    <p>See a color in HEX and RGB.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="15_Gradient_Maker/index.html"
+                    data-category="Colors"
+                    data-search="Gradient maker Mix two colors and choose an angle. Colors"
+                >
+                    <span class="project-number">15</span>
+                    <span class="category">Colors</span>
+                    <h2>Gradient Maker</h2>
+                    <p>Mix two colors and choose an angle.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="16_Dice_Roller/index.html"
+                    data-category="Games"
+                    data-search="Roll the dice Roll two dice and add the result. Games"
+                >
+                    <span class="project-number">16</span>
+                    <span class="category">Games</span>
+                    <h2>Roll the Dice</h2>
+                    <p>Roll two dice and add the result.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="17_Coin_Toss/index.html"
+                    data-category="Games"
+                    data-search="Heads or tails Toss a coin and keep track of both sides. Games"
+                >
+                    <span class="project-number">17</span>
+                    <span class="category">Games</span>
+                    <h2>Heads or Tails</h2>
+                    <p>Toss a coin and keep track of both sides.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="18_Number_Guess/index.html"
+                    data-category="Games"
+                    data-search="Guess my number Find a number between 1 and 100 in ten tries. Games"
+                >
+                    <span class="project-number">18</span>
+                    <span class="category">Games</span>
+                    <h2>Guess My Number</h2>
+                    <p>Find a number between 1 and 100 in ten tries.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="19_Rock_Paper_Scissors/index.html"
+                    data-category="Games"
+                    data-search="Rock, paper, scissors Play a round against a random computer choice. Games"
+                >
+                    <span class="project-number">19</span>
+                    <span class="category">Games</span>
+                    <h2>Rock, Paper, Scissors</h2>
+                    <p>Play a round against a random computer choice.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="20_Tic_Tac_Toe/index.html"
+                    data-category="Games"
+                    data-search="Tic-tac-toe A local two-player game on a three-by-three board. Games"
+                >
+                    <span class="project-number">20</span>
+                    <span class="category">Games</span>
+                    <h2>Tic-Tac-Toe</h2>
+                    <p>A local two-player game on a three-by-three board.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="21_Memory_Match/index.html"
+                    data-category="Games"
+                    data-search="Memory match Find all six pairs of matching symbols. Games"
+                >
+                    <span class="project-number">21</span>
+                    <span class="category">Games</span>
+                    <h2>Memory Match</h2>
+                    <p>Find all six pairs of matching symbols.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="22_Mini_Quiz/index.html"
+                    data-category="Games"
+                    data-search="Web basics quiz Five quick questions about HTML, CSS, and JavaScript. Games"
+                >
+                    <span class="project-number">22</span>
+                    <span class="category">Games</span>
+                    <h2>Web Basics Quiz</h2>
+                    <p>Five quick questions about HTML, CSS, and JavaScript.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="23_Tip_Calculator/index.html"
+                    data-category="Numbers"
+                    data-search="Split the bill Calculate a tip and the amount per person. Numbers"
+                >
+                    <span class="project-number">23</span>
+                    <span class="category">Numbers</span>
+                    <h2>Split the Bill</h2>
+                    <p>Calculate a tip and the amount per person.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="24_Expense_Tracker/index.html"
+                    data-category="Everyday"
+                    data-search="Pocket expenses Keep a small list of expenses in your browser. Everyday"
+                >
+                    <span class="project-number">24</span>
+                    <span class="category">Everyday</span>
+                    <h2>Pocket Expenses</h2>
+                    <p>Keep a small list of expenses in your browser.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="25_Discount_Calculator/index.html"
+                    data-category="Numbers"
+                    data-search="Sale price Find the discount and final price of an item. Numbers"
+                >
+                    <span class="project-number">25</span>
+                    <span class="category">Numbers</span>
+                    <h2>Sale Price</h2>
+                    <p>Find the discount and final price of an item.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="26_Percentage_Calculator/index.html"
+                    data-category="Numbers"
+                    data-search="Percentage finder Work out a percentage of any number. Numbers"
+                >
+                    <span class="project-number">26</span>
+                    <span class="category">Numbers</span>
+                    <h2>Percentage Finder</h2>
+                    <p>Work out a percentage of any number.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="27_Length_Converter/index.html"
+                    data-category="Numbers"
+                    data-search="Length converter Convert meters, kilometers, feet, inches, and miles. Numbers"
+                >
+                    <span class="project-number">27</span>
+                    <span class="category">Numbers</span>
+                    <h2>Length Converter</h2>
+                    <p>Convert meters, kilometers, feet, inches, and miles.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="28_Temperature_Converter/index.html"
+                    data-category="Numbers"
+                    data-search="Temperature converter Convert Celsius, Fahrenheit, and Kelvin. Numbers"
+                >
+                    <span class="project-number">28</span>
+                    <span class="category">Numbers</span>
+                    <h2>Temperature Converter</h2>
+                    <p>Convert Celsius, Fahrenheit, and Kelvin.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="29_Binary_Converter/index.html"
+                    data-category="Numbers"
+                    data-search="Decimal to binary Turn a whole decimal number into binary. Numbers"
+                >
+                    <span class="project-number">29</span>
+                    <span class="category">Numbers</span>
+                    <h2>Decimal to Binary</h2>
+                    <p>Turn a whole decimal number into binary.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="30_Multiplication_Table/index.html"
+                    data-category="Numbers"
+                    data-search="Times table Generate the first twelve multiples of a number. Numbers"
+                >
+                    <span class="project-number">30</span>
+                    <span class="category">Numbers</span>
+                    <h2>Times Table</h2>
+                    <p>Generate the first twelve multiples of a number.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="31_FAQ_Accordion/index.html"
+                    data-category="Interface"
+                    data-search="Study club FAQ Expandable questions using native HTML details. Interface"
+                >
+                    <span class="project-number">31</span>
+                    <span class="category">Interface</span>
+                    <h2>Study Club FAQ</h2>
+                    <p>Expandable questions using native HTML details.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="32_Content_Tabs/index.html"
+                    data-category="Interface"
+                    data-search="Learning notes Switch between three keyboard-friendly tabs. Interface"
+                >
+                    <span class="project-number">32</span>
+                    <span class="category">Interface</span>
+                    <h2>Learning Notes</h2>
+                    <p>Switch between three keyboard-friendly tabs.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="33_Modal_Window/index.html"
+                    data-category="Interface"
+                    data-search="Take a short break Open and close an accessible dialog. Interface"
+                >
+                    <span class="project-number">33</span>
+                    <span class="category">Interface</span>
+                    <h2>Take a Short Break</h2>
+                    <p>Open and close an accessible dialog.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="34_Toast_Notifications/index.html"
+                    data-category="Interface"
+                    data-search="Little notifications Show success, error, and information messages. Interface"
+                >
+                    <span class="project-number">34</span>
+                    <span class="category">Interface</span>
+                    <h2>Little Notifications</h2>
+                    <p>Show success, error, and information messages.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="35_Sidebar_Menu/index.html"
+                    data-category="Interface"
+                    data-search="Notebook navigation A slide-out menu with three working sections. Interface"
+                >
+                    <span class="project-number">35</span>
+                    <span class="category">Interface</span>
+                    <h2>Notebook Navigation</h2>
+                    <p>A slide-out menu with three working sections.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="36_Theme_Switcher/index.html"
+                    data-category="Interface"
+                    data-search="Day &amp; night A light and dark theme that remembers your choice. Interface"
+                >
+                    <span class="project-number">36</span>
+                    <span class="category">Interface</span>
+                    <h2>Day &amp; Night</h2>
+                    <p>A light and dark theme that remembers your choice.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="37_Profile_Card/index.html"
+                    data-category="Layouts"
+                    data-search="Student profile A simple profile card built with HTML and CSS. Layouts"
+                >
+                    <span class="project-number">37</span>
+                    <span class="category">Layouts</span>
+                    <h2>Student Profile</h2>
+                    <p>A simple profile card built with HTML and CSS.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="38_Product_Card/index.html"
+                    data-category="Layouts"
+                    data-search="Everyday mug Choose a mug color and add it to a small sample bag. Layouts"
+                >
+                    <span class="project-number">38</span>
+                    <span class="category">Layouts</span>
+                    <h2>Everyday Mug</h2>
+                    <p>Choose a mug color and add it to a small sample bag.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="39_Pricing_Cards/index.html"
+                    data-category="Layouts"
+                    data-search="Study space plans Compare sample plans with monthly and yearly prices. Layouts"
+                >
+                    <span class="project-number">39</span>
+                    <span class="category">Layouts</span>
+                    <h2>Study Space Plans</h2>
+                    <p>Compare sample plans with monthly and yearly prices.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="40_Recipe_Card/index.html"
+                    data-category="Layouts"
+                    data-search="Tomato toast A recipe layout with a checkable ingredient list. Layouts"
+                >
+                    <span class="project-number">40</span>
+                    <span class="category">Layouts</span>
+                    <h2>Tomato Toast</h2>
+                    <p>A recipe layout with a checkable ingredient list.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="41_Menu_Filter/index.html"
+                    data-category="Layouts"
+                    data-search="Corner café Filter a small café menu by category. Layouts"
+                >
+                    <span class="project-number">41</span>
+                    <span class="category">Layouts</span>
+                    <h2>Corner Café</h2>
+                    <p>Filter a small café menu by category.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="42_Image_Gallery/index.html"
+                    data-category="Layouts"
+                    data-search="Little landscapes Browse four local landscape illustrations. Layouts"
+                >
+                    <span class="project-number">42</span>
+                    <span class="category">Layouts</span>
+                    <h2>Little Landscapes</h2>
+                    <p>Browse four local landscape illustrations.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="43_Image_Preview/index.html"
+                    data-category="Everyday"
+                    data-search="Image preview Preview an image from your device without uploading it. Everyday"
+                >
+                    <span class="project-number">43</span>
+                    <span class="category">Everyday</span>
+                    <h2>Image Preview</h2>
+                    <p>Preview an image from your device without uploading it.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="44_Star_Rating/index.html"
+                    data-category="Interface"
+                    data-search="How was your visit? Choose and submit a rating from one to five. Interface"
+                >
+                    <span class="project-number">44</span>
+                    <span class="category">Interface</span>
+                    <h2>How Was Your Visit?</h2>
+                    <p>Choose and submit a rating from one to five.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="45_Progress_Steps/index.html"
+                    data-category="Interface"
+                    data-search="Ready for a day out Move forward and backward through a four-step guide. Interface"
+                >
+                    <span class="project-number">45</span>
+                    <span class="category">Interface</span>
+                    <h2>Ready For a Day Out</h2>
+                    <p>Move forward and backward through a four-step guide.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="46_Form_Validation/index.html"
+                    data-category="Interface"
+                    data-search="Sign-up form practice Validate a name, email, and matching passwords locally. Interface"
+                >
+                    <span class="project-number">46</span>
+                    <span class="category">Interface</span>
+                    <h2>Sign-up Form Practice</h2>
+                    <p>Validate a name, email, and matching passwords locally.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="47_Password_Generator/index.html"
+                    data-category="Text"
+                    data-search="Password generator Generate a password with adjustable length and characters. Text"
+                >
+                    <span class="project-number">47</span>
+                    <span class="category">Text</span>
+                    <h2>Password Generator</h2>
+                    <p>Generate a password with adjustable length and characters.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="48_Border_Radius_Playground/index.html"
+                    data-category="Colors"
+                    data-search="Round the corners Adjust a box’s corner radius, size, and color. Colors"
+                >
+                    <span class="project-number">48</span>
+                    <span class="category">Colors</span>
+                    <h2>Round the Corners</h2>
+                    <p>Adjust a box’s corner radius, size, and color.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="49_Typing_Test/index.html"
+                    data-category="Text"
+                    data-search="Typing practice Type a short passage and see time, speed, and accuracy. Text"
+                >
+                    <span class="project-number">49</span>
+                    <span class="category">Text</span>
+                    <h2>Typing Practice</h2>
+                    <p>Type a short passage and see time, speed, and accuracy.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+                <a
+                    class="project"
+                    href="50_Drawing_Pad/index.html"
+                    data-category="Everyday"
+                    data-search="Little drawing pad Draw with a mouse or touch and save a PNG. Everyday"
+                >
+                    <span class="project-number">50</span>
+                    <span class="category">Everyday</span>
+                    <h2>Little Drawing Pad</h2>
+                    <p>Draw with a mouse or touch and save a PNG.</p>
+                    <span class="open">Open project ↗</span>
+                </a>
+            </section>
+            <p id="empty" hidden>No projects match. Try a different search or category.</p>
+            <footer>
+                <span>Mini Web Projects</span>
+                <span>Made for Practice. Open any folder to see its files.</span>
+            </footer>
+        </main>
+    </body>
+</html>
