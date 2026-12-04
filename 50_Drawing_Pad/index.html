@@ -1,0 +1,53 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>Little drawing pad</title>
+        <link href="style.css" rel="stylesheet" />
+        <script defer="" src="script.js"></script>
+    </head>
+    <body>
+        <main>
+            <header class="project-heading">
+                <h1>Little Drawing Pad</h1>
+                <p class="muted">Make a quick sketch with your mouse, pen, or finger.</p>
+            </header>
+            <div class="split">
+                <div class="controls-panel">
+                    <div class="tools">
+                        <div>
+                            <label for="color">Ink color</label>
+                            <input id="color" type="color" value="#345a57" />
+                        </div>
+                        <div>
+                            <label for="size">
+                                Brush:
+                                <span id="size-value">5</span>
+                                px
+                            </label>
+                            <input id="size" max="30" min="1" type="range" value="5" />
+                        </div>
+                    </div>
+                    <div class="row">
+                        <button id="save">Save drawing</button>
+                        <button class="secondary" id="clear">Clear canvas</button>
+                        <button class="secondary" disabled="" id="undo">Undo clear</button>
+                    </div>
+                </div>
+                <div class="canvas-panel">
+                    <canvas
+                        aria-label="Freehand drawing area. Use a mouse, pen, or touch to draw."
+                        height="500"
+                        id="canvas"
+                        width="800"
+                    >
+                        Your browser does not support a drawing canvas.
+                    </canvas>
+                    <p class="status" id="status" role="status">The canvas is ready.</p>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
